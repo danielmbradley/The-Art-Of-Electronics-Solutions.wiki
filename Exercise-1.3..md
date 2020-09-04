@@ -1,5 +1,7 @@
 Prove the formulas for the series and parallel resistors.
 
+***
+
 Series Resistor Formula
 
 Using Kirchhoff's Voltage Law (KVL)
