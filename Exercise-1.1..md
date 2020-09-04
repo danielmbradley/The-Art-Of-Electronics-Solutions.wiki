@@ -6,7 +6,7 @@ A.
 
    _10k = 10,000Ω_
 
-   R<sub>combined</sub> = R<sub>1</sub> + R<sub>2</sub>
+   Using R<sub>combined</sub> = R<sub>1</sub> + R<sub>2</sub>
 
    R<sub>combined</sub> = 5kΩ + 10kΩ = **15kΩ**
 ***
@@ -17,7 +17,7 @@ B.
 
    _10k = 10,000Ω_
 
-   1/R<sub>combined</sub> = 1/R<sub>1</sub> + 1/R<sub>2</sub>
+   Using 1/R<sub>combined</sub> = 1/R<sub>1</sub> + 1/R<sub>2</sub>
 
    R<sub>combined</sub> = ((1/5kΩ) + (1/10kΩ))<sup>-1</sup> = (3/10kΩ)<sup>-1</sup> = **3.333kΩ**
 ***
