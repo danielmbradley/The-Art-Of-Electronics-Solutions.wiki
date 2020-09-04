@@ -1,16 +1,18 @@
 You have a 5k resistor and a 10k resistor. What is their combined resistance (a) in series and (b) in parallel?
 
-A. 5k = 5000Ω
+A. 
+   _5k = 5000Ω_
 
-   10k = 10,000Ω
+   _10k = 10,000Ω_
 
    R<sub>combined</sub> = R<sub>1</sub> + R<sub>2</sub>
 
    R<sub>combined</sub> = 5kΩ + 10kΩ = **15kΩ**
 
-B. 5k = 5000Ω
+B. 
+   _5k = 5000Ω_
 
-   10k = 10,000Ω
+   _10k = 10,000Ω_
 
    1/R<sub>combined</sub> = 1/R<sub>1</sub> + 1/R<sub>2</sub>
 
