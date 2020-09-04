@@ -6,3 +6,4 @@ P = I V = (V/R)/V = V<sup>2</sup>/R
 
 P<sub>dissipated</sub> = 12<sup>2</sup>/1 = **144W**
 
+***
