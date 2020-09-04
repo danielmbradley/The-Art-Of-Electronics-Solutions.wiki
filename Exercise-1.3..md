@@ -29,3 +29,5 @@ V/R<sub>1</sub> + V/R<sub>2</sub> + V/R<sub>3</sub> = V/R<sub>T</sub>
 V*(1/R<sub>1</sub> + 1/R<sub>2</sub> + 1/R<sub>3</sub>) = V*(1/R<sub>T</sub>)
 
 1/R<sub>1</sub> + 1/R<sub>2</sub> + 1/R<sub>3</sub> = 1/R<sub>T</sub>
+
+***
