@@ -36,5 +36,6 @@ Total surface area = 77.197898x10<sup>3</sup> + (729.6587699 * 2) = 78657.2154 c
 
 T = ∜(10<sup>10</sup>/(78657.2154*6x10<sup>-12</sup>)) = **12065.00609℃**
 
+Of course 12065.01℃ is a crazy temperature, it's over the melting point of copper at 1085℃. The solution to this problem is to use a material in the wire with a lower resistance, as well as to increase the surface area of the wire by using strategies such as multicore wire and thicker cables.
 
 ***
