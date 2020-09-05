@@ -10,7 +10,7 @@ Using Kirchhoff's Voltage Law (KVL)
 
 **IR<sub>1</sub> + IR<sub>2</sub> + IR<sub>3</sub> = IR<sub>T</sub>**
 
-**I*(R<sub>1</sub> + R<sub>2</sub> + R<sub>3</sub>) = IR<sub>T</sub>**
+**I(R<sub>1</sub> + R<sub>2</sub> + R<sub>3</sub>) = IR<sub>T</sub>**
 
 Divide by I
 
