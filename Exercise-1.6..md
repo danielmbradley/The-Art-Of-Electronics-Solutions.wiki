@@ -4,18 +4,37 @@ New York City requires about 10<sup>10</sup> watts of electrical power, at 115 v
 
 A. 
 
-Solution
+The total current that will flow through the cable is able to be calculated using:
+
+_I = P/V_
+
+I = P/V = 10<sup>10</sup> W/115 V = 86956521.739 A = 8.696x10<sup>7</sup>
+
+(8.696x10<sup>7</sup>)<sup>2</sup> x 5x10<sup>-8</sup> = **3.781x10<sup>8</sup> W/ft**
 
 ***
 
 B.
 
-Solution
+10<sup>10</sup> W/3.781x10<sup>8</sup> W/ft = **26.45 ft**
 
 ***
 
 C.
 
-Solution
+Using _T = ∜(P/(Aσ))_
+
+Converting ft to cm: 26.45 ft = 806.196 cm
+
+The surface area of the copper cabling will be:
+
+Area of the side of a cylinder = 2π * r * h= 2π * 15.24 = 95.755744 * 806.196 = 77.197898x10<sup>3</sup>
+
+Area of the end of a cylinder = π * r<sup>2</sup> = π * 15.24<sup>2</sup> = 729.6587699
+
+Total surface area = 77.197898x10<sup>3</sup> + (729.6587699 * 2) = 78657.2154 cm<sup>2</sup>
+
+T = ∜(10<sup>10</sup>/(78657.2154*6x10<sup>-12</sup>)) = **12065.00609℃**
+
 
 ***
