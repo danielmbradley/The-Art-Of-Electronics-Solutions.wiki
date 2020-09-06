@@ -2,4 +2,32 @@ For the circuit shown in Figure 1.12, with V = 30V and R<sub>1</sub> = R<sub>2</
 
 ***
 
-A)
+A.
+
+Solution
+
+***
+
+B.
+
+Solution 
+
+***
+
+C.
+
+Solution 
+
+***
+
+D.
+
+Solution 
+
+***
+
+E.
+
+Solution 
+
+***
