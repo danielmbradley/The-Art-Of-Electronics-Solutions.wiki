@@ -8,8 +8,14 @@ Using _V = IR_
 
 This assumes that the +10VDC source is precise
 
-If the internal DMM resistance in the 2V range is 10M, the voltage you read when the two are in series is 10M * I<sub>leakage</sub>, so you can work out what I<sub>leakage</sub> is.
+If the internal DMM resistance in the 2V range is 10M, the voltage you read when the two are in series is:
 
-Therefore, you can again use V = IR to work out that R<sub>leakage</sub> will be equal to (10V - V<sub>dmm</sub>) / I<sub>leakage</sub>.
+V = 10M * I<sub>leakage</sub>
+
+So you can work out what I<sub>leakage</sub> is.
+
+Therefore, you can again use V = IR to work out that:
+
+R<sub>leakage</sub> = (10V - V<sub>dmm</sub>) / I<sub>leakage</sub>.
 
 ***
