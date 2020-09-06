@@ -1,0 +1,1 @@
+For the circuit shown in Figure 1.12, with V = 30V and R<sub>1</sub> = R<sub>2</sub> = 10kΩ, find (a) the output voltage with no load attached (the open circuit voltage); (b) the output voltage with a 10k load (treat as a voltage divider, with R<sub>2</sub> and R<sub>load</sub> combined into a single resistor); (c) the 
